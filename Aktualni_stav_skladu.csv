@@ -1,4 +1,4 @@
-[LAST_UPDATE];30.11.2026 12:33;
+[LAST_UPDATE];30.11.2026 17:25;
 11;101010;Platan sv.lež. keg 15l;keg;.1500;33.0000
 11;101030;Platan sv.lež. keg 30l;keg;.3000;51.0000
 11;10103019;Platan sv.lež. DK keg 30l;keg;.3000;65.0000
@@ -187,7 +187,7 @@
 12;150050;Šenkovní sv.výč. keg 50l;keg;.5000;78.0000
 12;150050001;Privát sv.výč. keg 50l;keg;.5000;30.0000
 12;150050003;Vrták 10 sv.výč. keg 50l;keg;.5000;3.0000
-12;150550;Šenkovní sv.výč. la.20/0,5l;lahev;.1000;46.0000
+12;150550;Šenkovní sv.výč. la.20/0,5l;lahev;.1000;47.0000
 12;151010;Ježek 11 sv.lež. keg 15l;keg;.1500;26.0000
 12;151030;Ježek 11 sv.lež. keg 30l;keg;.3000;185.0000
 12;151030002;Vrták extra hořký ležák keg 30l;keg;.3000;18.0000
@@ -208,7 +208,7 @@
 12;193550001;Ježek Dukla 12 la.20/0,5l;lahev;.1000;73.0000
 12;193880;Ježek Dukla 12,MP 8x0,5l;lahev;.0400;3.0000
 12;195550001;Klášter sv.výčepní la.20/0,5l;lahev;.1000;30.0000
-12;196550001;Klášter 11 sv.ležák la.20/0,5l;lahev;.1000;406.0000
+12;196550001;Klášter 11 sv.ležák la.20/0,5l;lahev;.1000;408.0000
 12;197550001;Klášter Premium sv.lež. la.20/0,5l;lahev;.1000;88.0000
 12;360030;Rychtář Fojt sv.výč. keg 30l;keg;.3000;4.0000
 12;360050;Rychtář Fojt sv.výč. keg 50l;keg;.5000;17.0000
@@ -226,7 +226,7 @@
 12;381030;Rychtář Grunt sv.lež. keg 30l;keg;.3000;25.0000
 12;381050;Rychtář Grunt sv.lež. keg 50l;keg;.5000;67.0000
 12;381350;Rychtář Grunt 11 sv.lež. pl. 24/0,5l;plech;.1200;15.0000
-12;381550;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;151.0000
+12;381550;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;149.0000
 12;38155092;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;13.0000
 12;382030;Max X. sv.výč. keg 30l;keg;.3000;4.0000
 12;382050;Max X. sv.výč. keg 50l;keg;.5000;3.0000
@@ -279,8 +279,8 @@
 12;730350;Refresh Voda s chmelem pl.20/0,5l;plech;.1000;13.0000
 12;900050;Sodová voda keg 50l;keg;.5000;8.0000
 12;951690;ČH Grena f.12/0,5PET;lahev;.0600;1.0000
-12;952690;ČH Artézia neperlivá f.12/0,5PET;lahev;.0600;5.0000
-12;953690;ČH Artézia perlivá f.12/0,5PET;lahev;.0600;7.0000
+12;952690;ČH Artézia neperlivá f.12/0,5PET;lahev;.0600;7.0000
+12;953690;ČH Artézia perlivá f.12/0,5PET;lahev;.0600;5.0000
 12;968030;ČH Malináda, keg 30l;keg;.3000;4.0000
 12;968050;ČH Malináda, keg 50l;keg;.5000;11.0000
 12;968690;ČH Malináda f.12/0,5l PET;lahev;.0600;5.0000
@@ -312,13 +312,13 @@
 13;196550001;Klášter 11 sv.ležák la.20/0,5l;lahev;.1000;8.0000
 13;197550001;Klášter Premium sv.lež. la.20/0,5l;lahev;.1000;1.0000
 13;360030;Rychtář Fojt sv.výč. keg 30l;keg;.3000;14.0000
-13;360050;Rychtář Fojt sv.výč. keg 50l;keg;.5000;50.0000
+13;360050;Rychtář Fojt sv.výč. keg 50l;keg;.5000;52.0000
 13;360050002;Klášter sv.výč. keg 50l;keg;.5000;36.0000
 13;360550;Rychtář Fojt sv.výč. la.20/0,5l;lahev;.1000;10.0000
 13;362010;Rychtář Premium sv.lež. keg 15l;keg;.1500;12.0000
 13;362030;Rychtář Premium sv.lež. keg 30l;keg;.3000;32.0000
 13;362030002;Klášter Premium sv.lež. keg 30l;keg;.3000;13.0000
-13;362050;Rychtář Premium sv.lež. keg 50l;keg;.5000;63.0000
+13;362050;Rychtář Premium sv.lež. keg 50l;keg;.5000;62.0000
 13;362050002;Klášter Premium sv.lež. keg 50l;keg;.5000;50.0000
 13;362120;Rychtář Premium sv.lež. vl.obal 1l;l;.0100;1.0000
 13;362310001;HORAL PREMIUM Pilsner Lager pl.12/1l;plech;.1200;6.0000
@@ -336,11 +336,11 @@
 13;381010002;Klášter 11 sv. lež. keg 15l;keg;.1500;9.0000
 13;381030;Rychtář Grunt sv.lež. keg 30l;keg;.3000;124.0000
 13;381030002;Klášter 11 sv.lež. keg 30l;keg;.3000;42.0000
-13;381050;Rychtář Grunt sv.lež. keg 50l;keg;.5000;167.0000
-13;381050002;Klášter 11 sv.lež. keg 50l;keg;.5000;74.0000
+13;381050;Rychtář Grunt sv.lež. keg 50l;keg;.5000;165.0000
+13;381050002;Klášter 11 sv.lež. keg 50l;keg;.5000;75.0000
 13;381120;Rychtář Grunt sv.lež. vl.obal 1l;l;.0100;1.0000
 13;381230001;Klášter Premium sv.lež. pKeg 30l;pkeg;.3000;185.0000
-13;381350;Rychtář Grunt 11 sv.lež. pl. 24/0,5l;plech;.1200;15.0000
+13;381350;Rychtář Grunt 11 sv.lež. pl. 24/0,5l;plech;.1200;14.0000
 13;381550;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;25.0000
 13;38155092;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;2.0000
 13;382010;Max X. sv.výč. keg 15l;keg;.1500;.0000
@@ -381,11 +381,11 @@
 13;707010;Lobkowicz Prem. NEALKO keg 15l;keg;.1500;.0000
 13;707030;Lobkowicz Prem. NEALKO keg 30l;keg;.3000;5.0000
 13;707350;Lobkowicz Prem. NEALKO pl. 24/0,5l;plech;.1200;8.0000
-13;707550;Lobkowicz Prem. NEALKO la. 20/0,5l;lahev;.1000;7.0000
+13;707550;Lobkowicz Prem. NEALKO la. 20/0,5l;lahev;.1000;6.0000
 13;70755092;Lobkowicz Prem. NEALKO la. 20/0,5l;lahev;.1000;2.0000
 13;719010;Čertovský sp. sv.sp.och. keg 15l;keg;.1500;2.0000
 13;719030;Čertovský sp. sv.sp.och. keg 30l;keg;.3000;12.0000
-13;725030001;Refresh Citrus Mix keg 30l;keg;.3000;2.0000
+13;725030001;Refresh Citrus Mix keg 30l;keg;.3000;3.0000
 13;725350;Refresh Citrus Mix pl.24x0,5l;plech;.1200;5.0000
 13;726010001;Refresh Grapefruit keg 15l;keg;.1500;2.0000
 13;726030001;Refresh Grapefruit keg 30l;keg;.3000;3.0000
@@ -396,7 +396,7 @@
 13;730350;Refresh Voda s chmelem pl.20/0,5l;plech;.1000;10.0000
 13;900050;Sodová voda keg 50l;keg;.5000;64.0000
 13;951690;ČH Grena f.12/0,5PET;lahev;.0600;1.0000
-13;952690;ČH Artézia neperlivá f.12/0,5PET;lahev;.0600;21.0000
+13;952690;ČH Artézia neperlivá f.12/0,5PET;lahev;.0600;25.0000
 13;953690;ČH Artézia perlivá f.12/0,5PET;lahev;.0600;.0000
 13;968030;ČH Malináda, keg 30l;keg;.3000;3.0000
 13;968050;ČH Malináda, keg 50l;keg;.5000;9.0000
@@ -407,9 +407,9 @@
 13;970690;ČH Koala f.12/0,5l PET;lahev;.0600;2.0000
 13;971030;ČH Bezinka,keg 30l;keg;.3000;7.0000
 13;971050;ČH Bezinka, keg 50l;keg;.5000;12.0000
-13;971690;ČH Bezinka f.12/0,5l PET;lahev;.0600;7.0000
+13;971690;ČH Bezinka f.12/0,5l PET;lahev;.0600;5.0000
 13;974030;ČH Pomeranč a Maracuja, keg 30l;keg;.3000;5.0000
-13;974690;ČH Pomeranč a Maracuja f.12/0,5l PET;lahev;.0600;7.0000
+13;974690;ČH Pomeranč a Maracuja f.12/0,5l PET;lahev;.0600;4.0000
 14;101350;Platan sv.lež. pl. 24/0,5l;plech;.1200;2.0000
 14;10155092;Platan sv.lež. la.20/0,5l;lahev;.1000;.0000
 14;102030004;Harmonie sv.lež. keg 30l;keg;.3000;6.0000
