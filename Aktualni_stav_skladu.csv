@@ -1,4 +1,4 @@
-[LAST_UPDATE];09.12.2026 17:25;
+[LAST_UPDATE];10.12.2026 01:42;
 11;101000;Platan sv.lež. tank 1hl;tank;1.0000;10.0000
 11;101010;Platan sv.lež. keg 15l;keg;.1500;34.0000
 11;101030;Platan sv.lež. keg 30l;keg;.3000;224.0000
@@ -658,7 +658,6 @@
 17;374030;Rychtář Rataj sv.lež., keg 30l;keg;.3000;8.0000
 17;374050;Rychtář Rataj sv.lež., keg 50l;keg;.5000;8.0000
 17;377030;Svatomartinský ležák extra chm., keg 30l;keg;.3000;10.0000
-17;377550;Svatomartinský extra chm.la.20/0,5l;lahev;.1000;.0000
 17;377900;Svatomartinský lež. extra chm.krt.3/0,5l;lahev;.0150;.0000
 17;381010;Rychtář Grunt sv. lež. keg 15l;keg;.1500;8.0000
 17;381030;Rychtář Grunt sv.lež. keg 30l;keg;.3000;39.0000
