@@ -1,4 +1,4 @@
-[LAST_UPDATE];11.12.2026 09:25;
+[LAST_UPDATE];11.12.2026 10:26;
 11;101010;Platan sv.lež. keg 15l;keg;.1500;26.0000
 11;101030;Platan sv.lež. keg 30l;keg;.3000;184.0000
 11;101050;Platan sv.lež. keg 50l;keg;.5000;284.0000
@@ -15,7 +15,7 @@
 11;103030;Protiv. Granát ptm.lež. keg 30l;keg;.3000;21.0000
 11;103550;Protiv. Granát ptm.lež. la.20/0,5l;lahev;.1000;96.0000
 11;10355092;Protiv. Granát ptm.lež. la.20/0,5l;lahev;.1000;.0000
-11;104030;Platan 10 sv.výč. keg 30l;keg;.3000;37.0000
+11;104030;Platan 10 sv.výč. keg 30l;keg;.3000;36.0000
 11;104050;Platan 10 sv.výč. keg 50l;keg;.5000;59.0000
 11;104351;Platan 10 sv.výč. pl. 24/0,5l;plech;.1200;21.0000
 11;104550;Platan 10 sv.výč. 20/0,5l;lahev;.1000;362.0000
@@ -163,7 +163,6 @@
 12;10155092;Platan sv.lež. la.20/0,5l;lahev;.1000;16.0000
 12;102030004;Harmonie sv.lež. keg 30l;keg;.3000;1.0000
 12;102350;Platan Prem. sv.lež. pl. 24/0,5l;plech;.1200;1.0000
-12;103030;Protiv. Granát ptm.lež. keg 30l;keg;.3000;1.0000
 12;103550;Protiv. Granát ptm.lež. la.20/0,5l;lahev;.1000;1.0000
 12;10355092;Protiv. Granát ptm.lež. la.20/0,5l;lahev;.1000;16.0000
 12;104351;Platan 10 sv.výč. pl. 24/0,5l;plech;.1200;6.0000
@@ -173,41 +172,41 @@
 12;135350001;Bertold ležák pl. 24/0,5l;plech;.1200;8.0000
 12;135550;Bertold sv. lež., la 20/0,5l;lahev;.1000;100.0000
 12;148550;Argus Čerstvý chmel 12 la. 20/0,5l;lahev;.1000;4.0000
-12;150030;Šenkovní sv.výč. keg 30l;keg;.3000;32.0000
+12;150030;Šenkovní sv.výč. keg 30l;keg;.3000;30.0000
 12;150030001;Privát sv.výč. keg 30l;keg;.3000;5.0000
 12;150030003;Vrták 10 sv.výč. keg 30l;keg;.3000;5.0000
-12;150050;Šenkovní sv.výč. keg 50l;keg;.5000;115.0000
+12;150050;Šenkovní sv.výč. keg 50l;keg;.5000;112.0000
 12;150050001;Privát sv.výč. keg 50l;keg;.5000;30.0000
 12;150050003;Vrták 10 sv.výč. keg 50l;keg;.5000;6.0000
 12;150550;Šenkovní sv.výč. la.20/0,5l;lahev;.1000;22.0000
 12;15100099;Ježek 11 sv.lež.tank 1l;l;.0100;44.0000
-12;151010;Ježek 11 sv.lež. keg 15l;keg;.1500;30.0000
+12;151010;Ježek 11 sv.lež. keg 15l;keg;.1500;28.0000
 12;151010005;Bauerova 11 sv.lež. keg 15l;keg;.1500;3.0000
-12;151030;Ježek 11 sv.lež. keg 30l;keg;.3000;248.0000
+12;151030;Ježek 11 sv.lež. keg 30l;keg;.3000;245.0000
 12;151030001;Privát 11 sv.lež. keg 30l;keg;.3000;4.0000
 12;151030002;Vrták extra hořký ležák keg 30l;keg;.3000;13.0000
 12;151030005;Bauerova 11 sv.lež. keg 30l;keg;.3000;16.0000
-12;151050;Ježek 11 sv.lež. keg 50l;keg;.5000;326.0000
+12;151050;Ježek 11 sv.lež. keg 50l;keg;.5000;323.0000
 12;151050002;Vrták extra hořký ležák keg 50l;keg;.5000;24.0000
 12;151050005;Bauerova 11 sv.lež. keg 50l;keg;.5000;6.0000
-12;151550;Ježek 11 sv.lež. la.20/0,5l;lahev;.1000;348.0000
+12;151550;Ježek 11 sv.lež. la.20/0,5l;lahev;.1000;330.0000
 12;15155092;Ježek 11 sv.lež. la.20/0,5l;lahev;.1000;4.0000
 12;151750;Ježek 11 sv.lež. krt.la.20/0,5l;lahev;.1000;8.0000
-12;155010;Ježek kvasnicový  keg 15l;keg;.1500;3.0000
-12;155030;Ježek kvasnicový keg 30l;keg;.3000;47.0000
-12;155050;Ježek kvasnicový keg 50;keg;.5000;45.0000
+12;155010;Ježek kvasnicový  keg 15l;keg;.1500;2.0000
+12;155030;Ježek kvasnicový keg 30l;keg;.3000;44.0000
+12;155050;Ježek kvasnicový keg 50;keg;.5000;44.0000
 12;193010;Ježek Duklák 12, keg 15l;keg;.1500;3.0000
 12;193030;Ježek Duklák 12, keg 30l;keg;.3000;23.0000
-12;193350;Ježek Duklák 12 sv.lež. pl.24/0,5l;plech;.1200;141.0000
+12;193350;Ježek Duklák 12 sv.lež. pl.24/0,5l;plech;.1200;137.0000
 12;193550;Argus sv.výč. la.20/0,5l;lahev;.1000;576.0000
-12;193550001;Ježek Dukla 12 la.20/0,5l;lahev;.1000;71.0000
+12;193550001;Ježek Dukla 12 la.20/0,5l;lahev;.1000;70.0000
 12;193880;Ježek Dukla 12,MP 8x0,5l;lahev;.0400;2.0000
 12;195550001;Klášter sv.výčepní la.20/0,5l;lahev;.1000;38.0000
-12;196550001;Klášter 11 sv.ležák la.20/0,5l;lahev;.1000;264.0000
+12;196550001;Klášter 11 sv.ležák la.20/0,5l;lahev;.1000;256.0000
 12;197550001;Klášter Premium sv.lež. la.20/0,5l;lahev;.1000;151.0000
 12;360030;Rychtář Fojt sv.výč. keg 30l;keg;.3000;3.0000
 12;360050;Rychtář Fojt sv.výč. keg 50l;keg;.5000;12.0000
-12;360550;Rychtář Fojt sv.výč. la.20/0,5l;lahev;.1000;121.0000
+12;360550;Rychtář Fojt sv.výč. la.20/0,5l;lahev;.1000;105.0000
 12;362010;Rychtář Premium sv.lež. keg 15l;keg;.1500;2.0000
 12;362030;Rychtář Premium sv.lež. keg 30l;keg;.3000;4.0000
 12;362310004;Rychtář Tradiční ležák sv.lež.  pl.12/1l;plech;.1200;2.0000
@@ -223,11 +222,11 @@
 12;381050;Rychtář Grunt sv.lež. keg 50l;keg;.5000;74.0000
 12;381050004;Škochův sv.lež.keg 50l;keg;.5000;3.0000
 12;381350;Rychtář Grunt 11 sv.lež. pl. 24/0,5l;plech;.1200;13.0000
-12;381550;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;176.0000
+12;381550;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;144.0000
 12;38155092;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;4.0000
 12;382030;Max X. sv.výč. keg 30l;keg;.3000;7.0000
 12;382050;Max X. sv.výč. keg 50l;keg;.5000;9.0000
-12;450050;Tas sv.výč. keg 50l;keg;.5000;4.0000
+12;450050;Tas sv.výč. keg 50l;keg;.5000;2.0000
 12;450550;Tas sv.výč. la.20/0,5l;lahev;.1000;8.0000
 12;451010;Páter sv.lež. keg 15l;keg;.1500;3.0000
 12;451030;Páter sv.lež. keg 30l;keg;.3000;14.0000
@@ -242,10 +241,7 @@
 12;45355092;Granát ČH tm.lež. la.20/0,5l;lahev;.1000;16.0000
 12;455030;Sklepní sv.výč.nef. keg 30l;keg;.3000;2.0000
 12;455550;Sklepní sv.výč.nef. la.20/0,5l;lahev;.1000;.0000
-12;461030;Velen sv.pšeničné keg 30l;keg;.3000;.0000
 12;475550910;Démon 13 ptm.la.;lahev;.0050;1.0000
-12;478030;Flying Cloud IPA ptm.svrch.kvaš. keg 30l;keg;.3000;.0000
-12;478550;Flying Cloud IPA,ptm.svrch.kvaš.la20/0,5;lahev;.1000;.0000
 12;479010;Hořká 11 sv.lež.keg 15l;keg;.1500;2.0000
 12;479030;Hořká 11 sv.lež.keg 30l;keg;.3000;5.0000
 12;479050;Hořká 11 sv.lež.keg 50l;keg;.5000;5.0000
@@ -262,8 +258,7 @@
 12;702030;Lobkowicz Prem. LEŽÁK keg 30l;keg;.3000;5.0000
 12;702350;Lobkowicz Prem. LEŽÁK pl. 24/0,5l;plech;.1200;19.0000
 12;702550;Lobkowicz Prem. LEŽÁK la. 20/0,5l;lahev;.1000;2.0000
-12;703030;Lobkowicz Prem. ČERNÝ keg 30l;keg;.3000;1.0000
-12;703550;Lobkowicz Prem. ČERNÝ 20/0,5l;lahev;.1000;1.0000
+12;703550;Lobkowicz Prem. ČERNÝ 20/0,5l;lahev;.1000;.0000
 12;707030;Lobkowicz Prem. NEALKO keg 30l;keg;.3000;5.0000
 12;707350;Lobkowicz Prem. NEALKO pl. 24/0,5l;plech;.1200;24.0000
 12;707550;Lobkowicz Prem. NEALKO la. 20/0,5l;lahev;.1000;6.0000
@@ -287,8 +282,8 @@
 12;969690;ČH Citronáda f.12/0,5l PET;lahev;.0600;6.0000
 12;970030;ČH Koala, keg 30l;keg;.3000;2.0000
 12;970690;ČH Koala f.12/0,5l PET;lahev;.0600;3.0000
-12;971030;ČH Bezinka,keg 30l;keg;.3000;5.0000
-12;971050;ČH Bezinka, keg 50l;keg;.5000;16.0000
+12;971030;ČH Bezinka,keg 30l;keg;.3000;4.0000
+12;971050;ČH Bezinka, keg 50l;keg;.5000;15.0000
 12;971690;ČH Bezinka f.12/0,5l PET;lahev;.0600;5.0000
 12;974030;ČH Pomeranč a Maracuja, keg 30l;keg;.3000;3.0000
 12;974050;ČH Pomeranč a Maracuja, keg 50l;keg;.5000;3.0000
@@ -323,7 +318,7 @@
 13;362050002;Klášter Premium sv.lež. keg 50l;keg;.5000;23.0000
 13;362120;Rychtář Premium sv.lež. vl.obal 1l;l;.0100;2.0000
 13;362310001;HORAL PREMIUM Pilsner Lager pl.12/1l;plech;.1200;6.0000
-13;362310004;Rychtář Tradiční ležák sv.lež.  pl.12/1l;plech;.1200;5.0000
+13;362310004;Rychtář Tradiční ležák sv.lež.  pl.12/1l;plech;.1200;4.0000
 13;362350;Rychtář Premium sv.lež. pl. 24/0,5l;plech;.1200;7.0000
 13;362550;Rychtář Prem.sv.lež.la.20/0,5l;lahev;.1000;25.0000
 13;365010;Rychtář Natur kv.sv.lež. keg 15l;keg;.1500;.0000
@@ -342,7 +337,7 @@
 13;381050002;Klášter 11 sv.lež. keg 50l;keg;.5000;113.0000
 13;381120;Rychtář Grunt sv.lež. vl.obal 1l;l;.0100;1.0000
 13;381230001;Klášter Premium sv.lež. pKeg 30l;pkeg;.3000;185.0000
-13;381350;Rychtář Grunt 11 sv.lež. pl. 24/0,5l;plech;.1200;14.0000
+13;381350;Rychtář Grunt 11 sv.lež. pl. 24/0,5l;plech;.1200;13.0000
 13;381550;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;15.0000
 13;38155092;Rychtář Grunt 11 sv.lež.la.20/0,5l;lahev;.1000;.0000
 13;382010;Max X. sv.výč. keg 15l;keg;.1500;10.0000
@@ -646,7 +641,7 @@
 17;377030;Svatomartinský ležák extra chm., keg 30l;keg;.3000;9.0000
 17;377900;Svatomartinský lež. extra chm.krt.3/0,5l;lahev;.0150;.0000
 17;381010;Rychtář Grunt sv. lež. keg 15l;keg;.1500;5.0000
-17;381030;Rychtář Grunt sv.lež. keg 30l;keg;.3000;28.0000
+17;381030;Rychtář Grunt sv.lež. keg 30l;keg;.3000;27.0000
 17;381030002;Klášter 11 sv.lež. keg 30l;keg;.3000;5.0000
 17;381050;Rychtář Grunt sv.lež. keg 50l;keg;.5000;83.0000
 17;381050002;Klášter 11 sv.lež. keg 50l;keg;.5000;14.0000
