@@ -1,4 +1,4 @@
-[LAST_UPDATE];14.12.2026 17:25;
+[LAST_UPDATE];15.12.2026 01:43;
 11;101010;Platan sv.lež. keg 15l;keg;.1500;20.0000
 11;101030;Platan sv.lež. keg 30l;keg;.3000;160.0000
 11;101050;Platan sv.lež. keg 50l;keg;.5000;235.0000
@@ -169,7 +169,7 @@
 12;105030;Platan kv.sv.lež. keg 30l;keg;.3000;1.0000
 12;107550;Platan sv.nealk. la.20/0,5l;lahev;.1000;.0000
 12;132350001;Bertold nealko pl.24/05l;plech;.1200;8.0000
-12;132550;Bertold sv.nealk. la.20/0,5l;lahev;.1000;24.0000
+12;132550;Bertold sv.nealk. la.20/0,5l;lahev;.1000;8.0000
 12;135350001;Bertold ležák pl. 24/0,5l;plech;.1200;8.0000
 12;135550;Bertold sv. lež., la 20/0,5l;lahev;.1000;84.0000
 12;150030;Šenkovní sv.výč. keg 30l;keg;.3000;21.0000
@@ -203,7 +203,7 @@
 12;193550001;Ježek Dukla 12 la.20/0,5l;lahev;.1000;71.0000
 12;193880;Ježek Dukla 12,MP 8x0,5l;lahev;.0400;2.0000
 12;195550001;Klášter sv.výčepní la.20/0,5l;lahev;.1000;38.0000
-12;196550001;Klášter 11 sv.ležák la.20/0,5l;lahev;.1000;488.0000
+12;196550001;Klášter 11 sv.ležák la.20/0,5l;lahev;.1000;396.0000
 12;197550001;Klášter Premium sv.lež. la.20/0,5l;lahev;.1000;99.0000
 12;360030;Rychtář Fojt sv.výč. keg 30l;keg;.3000;3.0000
 12;360050;Rychtář Fojt sv.výč. keg 50l;keg;.5000;12.0000
@@ -616,7 +616,7 @@
 17;102350;Platan Prem. sv.lež. pl. 24/0,5l;plech;.1200;4.0000
 17;103030;Protiv. Granát ptm.lež. keg 30l;keg;.3000;1.0000
 17;10355092;Protiv. Granát ptm.lež. la.20/0,5l;lahev;.1000;2.0000
-17;104351;Platan 10 sv.výč. pl. 24/0,5l;plech;.1200;1.0000
+17;104351;Platan 10 sv.výč. pl. 24/0,5l;plech;.1200;2.0000
 17;104550;Platan 10 sv.výč. 20/0,5l;lahev;.1000;20.0000
 17;107550;Platan sv.nealk. la.20/0,5l;lahev;.1000;13.0000
 17;150030;Šenkovní sv.výč. keg 30l;keg;.3000;3.0000
