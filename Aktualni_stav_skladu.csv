@@ -1,18 +1,18 @@
-[LAST_UPDATE];16.12.2026 17:25;
+[LAST_UPDATE];17.12.2026 01:45;
 11;101000;Platan sv.lež. tank 1hl;tank;1.0000;20.0000
 11;101010;Platan sv.lež. keg 15l;keg;.1500;40.0000
 11;101030;Platan sv.lež. keg 30l;keg;.3000;224.0000
 11;101050;Platan sv.lež. keg 50l;keg;.5000;471.0000
 11;101350;Platan sv.lež. pl. 24/0,5l;plech;.1200;413.0000
 11;101350008;PRAGUS Premium LAGER pl. 24/0,5l;plech;.1200;38.0000
-11;101550;Platan sv.lež. la.20/0,5l;lahev;.1000;728.0000
+11;101550;Platan sv.lež. la.20/0,5l;lahev;.1000;729.0000
 11;10155092;Platan sv.lež. la.20/0,5l;lahev;.1000;1.0000
 11;102000;Platan Premium světlý ležák tank 1hl;tank;1.0000;10.0000
 11;102010;Platan Prem.sv.lež. keg 15l;keg;.1500;12.0000
 11;102030;Platan Prem.sv.lež. keg 30l;keg;.3000;44.0000
 11;102050;Platan Prem.sv.lež. keg 50l;keg;.5000;26.0000
 11;102350;Platan Prem. sv.lež. pl. 24/0,5l;plech;.1200;63.0000
-11;102550;Platan Prem.sv.lež. la.20/0,5l;lahev;.1000;71.0000
+11;102550;Platan Prem.sv.lež. la.20/0,5l;lahev;.1000;72.0000
 11;103010;Protiv. Granát ptm.lež. keg 15l;keg;.1500;2.0000
 11;103030;Protiv. Granát ptm.lež. keg 30l;keg;.3000;20.0000
 11;103550;Protiv. Granát ptm.lež. la.20/0,5l;lahev;.1000;82.0000
@@ -20,7 +20,7 @@
 11;104030;Platan 10 sv.výč. keg 30l;keg;.3000;33.0000
 11;104050;Platan 10 sv.výč. keg 50l;keg;.5000;52.0000
 11;104351;Platan 10 sv.výč. pl. 24/0,5l;plech;.1200;19.0000
-11;104550;Platan 10 sv.výč. 20/0,5l;lahev;.1000;222.0000
+11;104550;Platan 10 sv.výč. 20/0,5l;lahev;.1000;224.0000
 11;105030;Platan kv.sv.lež. keg 30l;keg;.3000;9.0000
 11;107550;Platan sv.nealk. la.20/0,5l;lahev;.1000;56.0000
 11;117250;Argus Maestic sv.lež. pl. 18/0,5l;plech;.0900;136.0000
