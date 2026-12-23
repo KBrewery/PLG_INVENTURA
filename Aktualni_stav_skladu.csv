@@ -1,4 +1,4 @@
-[LAST_UPDATE];22.12.2026 17:25;
+[LAST_UPDATE];23.12.2026 01:47;
 11;101000;Platan sv.lež. tank 1hl;tank;1.0000;10.0000
 11;101010;Platan sv.lež. keg 15l;keg;.1500;22.0000
 11;101030;Platan sv.lež. keg 30l;keg;.3000;150.0000
@@ -707,7 +707,8 @@
 17;479010008;Sosák 11° hořký ležák, keg 15l;keg;.1500;1.0000
 17;479030;Hořká 11 sv.lež.keg 30l;keg;.3000;85.0000
 17;479030008;Sosák 11° hořký ležák, keg 30l;keg;.3000;1.0000
-17;479050;Hořká 11 sv.lež.keg 50l;keg;.5000;108.0000
+17;479050;Hořká 11 sv.lež.keg 50l;keg;.5000;107.0000
+17;479050005;PéKáčko 11 sv.lež. keg 50l;keg;.5000;1.0000
 17;479050008;Sosák 11° hořký ležák, keg 50l;keg;.5000;2.0000
 17;479060;Hořká 11 sv.lež. keg 10l;keg;.1000;1.0000
 17;479070;Hořká 11 sv.lež. soudek 5l;soudek;.0500;1.0000
