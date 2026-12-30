@@ -1,4 +1,4 @@
-[LAST_UPDATE];30.12.2026 09:25;
+[LAST_UPDATE];30.12.2026 09:40;
 11;101010;Platan sv.lež. keg 15l;keg;.1500;21.0000
 11;101030;Platan sv.lež. keg 30l;keg;.3000;123.0000
 11;101050;Platan sv.lež. keg 50l;keg;.5000;197.0000
@@ -165,14 +165,14 @@
 12;15100099;Ježek 11 sv.lež.tank 1l;l;.0100;44.0000
 12;151010;Ježek 11 sv.lež. keg 15l;keg;.1500;25.0000
 12;151010005;Bauerova 11 sv.lež. keg 15l;keg;.1500;2.0000
-12;151030;Ježek 11 sv.lež. keg 30l;keg;.3000;154.0000
+12;151030;Ježek 11 sv.lež. keg 30l;keg;.3000;153.0000
 12;151030001;Privát 11 sv.lež. keg 30l;keg;.3000;5.0000
 12;151030002;Vrták extra hořký ležák keg 30l;keg;.3000;56.0000
 12;151030005;Bauerova 11 sv.lež. keg 30l;keg;.3000;14.0000
 12;151030006;Ježek 11 sv.lež. keg 30l 6M;keg;.3000;43.0000
 12;151050;Ježek 11 sv.lež. keg 50l;keg;.5000;314.0000
 12;151050002;Vrták extra hořký ležák keg 50l;keg;.5000;18.0000
-12;151550;Ježek 11 sv.lež. la.20/0,5l;lahev;.1000;208.0000
+12;151550;Ježek 11 sv.lež. la.20/0,5l;lahev;.1000;207.0000
 12;15155092;Ježek 11 sv.lež. la.20/0,5l;lahev;.1000;.0000
 12;155010;Ježek kvasnicový  keg 15l;keg;.1500;1.0000
 12;155030;Ježek kvasnicový keg 30l;keg;.3000;43.0000
@@ -260,7 +260,7 @@
 12;968050;ČH Malináda, keg 50l;keg;.5000;10.0000
 12;968690;ČH Malináda f.12/0,5l PET;lahev;.0600;7.0000
 12;969690;ČH Citronáda f.12/0,5l PET;lahev;.0600;5.0000
-12;970690;ČH Koala f.12/0,5l PET;lahev;.0600;8.0000
+12;970690;ČH Koala f.12/0,5l PET;lahev;.0600;7.0000
 12;971030;ČH Bezinka,keg 30l;keg;.3000;5.0000
 12;971050;ČH Bezinka, keg 50l;keg;.5000;8.0000
 12;971690;ČH Bezinka f.12/0,5l PET;lahev;.0600;6.0000
