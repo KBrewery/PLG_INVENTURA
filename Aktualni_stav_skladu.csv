@@ -1,4 +1,4 @@
-[LAST_UPDATE];31.12.2026 09:25;
+[LAST_UPDATE];31.12.2026 12:15;
 11;101010;Platan sv.lež. keg 15l;keg;.1500;44.0000
 11;101030;Platan sv.lež. keg 30l;keg;.3000;147.0000
 11;101050;Platan sv.lež. keg 50l;keg;.5000;326.0000
@@ -289,7 +289,7 @@
 13;360030;Rychtář Fojt sv.výč. keg 30l;keg;.3000;14.0000
 13;360050;Rychtář Fojt sv.výč. keg 50l;keg;.5000;55.0000
 13;360050002;Klášter sv.výč. keg 50l;keg;.5000;24.0000
-13;360550;Rychtář Fojt sv.výč. la.20/0,5l;lahev;.1000;3.0000
+13;360550;Rychtář Fojt sv.výč. la.20/0,5l;lahev;.1000;2.0000
 13;36200099;Rychtář Prem.sv.lež. tank 1l;l;.0100;.0000
 13;362010;Rychtář Premium sv.lež. keg 15l;keg;.1500;9.0000
 13;362030;Rychtář Premium sv.lež. keg 30l;keg;.3000;43.0000
@@ -324,7 +324,7 @@
 13;450050;Tas sv.výč. keg 50l;keg;.5000;3.0000
 13;450550;Tas sv.výč. la.20/0,5l;lahev;.1000;1.0000
 13;451010;Páter sv.lež. keg 15l;keg;.1500;1.0000
-13;451050;Páter sv.lež. keg 50l;keg;.5000;8.0000
+13;451050;Páter sv.lež. keg 50l;keg;.5000;9.0000
 13;451550;Páter sv.lež. la.20/0,5l;lahev;.1000;14.0000
 13;452050;ČH Ležák sv.lež. keg 50l;keg;.5000;6.0000
 13;452550;ČH Ležák sv.lež. la.20/0,5l;lahev;.1000;9.0000
@@ -340,8 +340,8 @@
 13;475550910;Démon 13 ptm.la.;lahev;.0050;1.0000
 13;476550;Max X sv.výč. la.20/0,5l;lahev;.1000;.0000
 13;479010;Hořká 11 sv.lež.keg 15l;keg;.1500;2.0000
-13;479030;Hořká 11 sv.lež.keg 30l;keg;.3000;6.0000
-13;479050;Hořká 11 sv.lež.keg 50l;keg;.5000;8.0000
+13;479030;Hořká 11 sv.lež.keg 30l;keg;.3000;7.0000
+13;479050;Hořká 11 sv.lež.keg 50l;keg;.5000;7.0000
 13;479350;Hořká 11 sv.lež. pl. 24/0,5l;plech;.1200;8.0000
 13;479550;Hořká 11 sv.lež.la.20x0,5l;lahev;.1000;1.0000
 13;47955092;Hořká 11 sv.lež.la.20x0,5l;lahev;.1000;.0000
@@ -372,20 +372,20 @@
 13;730350;Refresh Voda s chmelem pl.20/0,5l;plech;.1000;40.0000
 13;900050;Sodová voda keg 50l;keg;.5000;63.0000
 13;951690;ČH Grena f.12/0,5PET;lahev;.0600;1.0000
-13;952690;ČH Artézia neperlivá f.12/0,5PET;lahev;.0600;29.0000
+13;952690;ČH Artézia neperlivá f.12/0,5PET;lahev;.0600;36.0000
 13;953690;ČH Artézia perlivá f.12/0,5PET;lahev;.0600;1.0000
 13;968030;ČH Malináda, keg 30l;keg;.3000;2.0000
 13;968050;ČH Malináda, keg 50l;keg;.5000;5.0000
-13;968690;ČH Malináda f.12/0,5l PET;lahev;.0600;6.0000
-13;969690;ČH Citronáda f.12/0,5l PET;lahev;.0600;2.0000
+13;968690;ČH Malináda f.12/0,5l PET;lahev;.0600;5.0000
+13;969690;ČH Citronáda f.12/0,5l PET;lahev;.0600;1.0000
 13;970030;ČH Koala, keg 30l;keg;.3000;3.0000
 13;970050;ČH Koala, keg 50l;keg;.5000;8.0000
-13;970690;ČH Koala f.12/0,5l PET;lahev;.0600;10.0000
+13;970690;ČH Koala f.12/0,5l PET;lahev;.0600;9.0000
 13;971030;ČH Bezinka,keg 30l;keg;.3000;15.0000
 13;971050;ČH Bezinka, keg 50l;keg;.5000;13.0000
-13;971690;ČH Bezinka f.12/0,5l PET;lahev;.0600;7.0000
+13;971690;ČH Bezinka f.12/0,5l PET;lahev;.0600;5.0000
 13;974030;ČH Pomeranč a Maracuja, keg 30l;keg;.3000;2.0000
-13;974690;ČH Pomeranč a Maracuja f.12/0,5l PET;lahev;.0600;8.0000
+13;974690;ČH Pomeranč a Maracuja f.12/0,5l PET;lahev;.0600;7.0000
 14;101350;Platan sv.lež. pl. 24/0,5l;plech;.1200;3.0000
 14;10155092;Platan sv.lež. la.20/0,5l;lahev;.1000;.0000
 14;102030004;Harmonie sv.lež. keg 30l;keg;.3000;5.0000
